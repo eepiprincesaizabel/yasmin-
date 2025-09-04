@@ -1,0 +1,42 @@
+body{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+    background-color: darkslateblue;
+    color: floralwhite;
+}
+
+h1{
+    color: rgb(142, 129, 219);
+    margin-bottom: 30px;
+}
+
+#contador{
+    font-size: 4rem;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+button{
+    background-color: rgb(114, 58, 167);
+    color: aliceblue;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+button:hover{
+    background-color: darkslateblue;
+    box-shadow: 8px 8px 8px black
+}
+
+#diminuir{
+margin-top: 10px;
+padding: 10px;
+}
+
